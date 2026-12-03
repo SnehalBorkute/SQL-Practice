@@ -1,4 +1,3 @@
-PART A – 20 THEORETICAL QUESTIONS
 Q1. What is a duplicate record?
 Explain when two rows can be considered duplicate records in a table.
 => when the table includes  exact same entry in  two or more rows  then it is  a duplicate record
