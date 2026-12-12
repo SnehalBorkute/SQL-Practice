@@ -31,7 +31,8 @@ Why do NULL values appear after LEFT, RIGHT and FULL OUTER JOIN? How can IS NULL
 IS NULL identify unmatched records beacuse if there is not matching any value then is store null value
  
 Q.6. what is Cross Join
- => the join the the cartesian product means each record from left table  combine with each of other table
+ => A Cross Join returns the Cartesian product of two tables, where every row from
+ the first table is combined with every row from the second table.
 
 
 use practice
